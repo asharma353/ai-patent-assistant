@@ -75,8 +75,8 @@ flowchart LR
 **Prerequisites:** Node.js 18+, an [Anthropic API key](https://console.anthropic.com/), and (recommended) a [Tavily API key](https://tavily.com).
 
 ```bash
-git clone https://github.com/asharma353/patent-assist.git
-cd patent-assist
+git clone https://github.com/asharma353/ai-patent-assistant.git
+cd ai-patent-assistant
 
 # 1. Configure environment
 cp .env.example backend/.env        # then edit backend/.env and add your keys
@@ -106,7 +106,7 @@ See [`.env.example`](.env.example) for the full annotated list.
 ## Project Structure
 
 ```
-patent-assist/
+ai-patent-assistant/
 ├── backend/
 │   ├── routes/         # chat · patent · patentSearch · overlapAnalysis
 │   ├── services/       # claude · tavily · similarity · overlap · suggestions · cache · redis · pdf
