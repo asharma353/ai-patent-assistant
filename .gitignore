@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+yarn.lock
+
+# Environment variables (never commit real keys)
+.env
+.env.local
+.env.*.local
+
+# Runtime session data
+backend/storage/*
+!backend/storage/.gitkeep
+
+# Local development notes / archived docs (not for publication)
+_devnotes/
+
+# Build outputs
+dist/
+build/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*.bak2
+
+# Temporary files
+*.tmp
+tmp/
+temp/
